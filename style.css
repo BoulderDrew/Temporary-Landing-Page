@@ -205,9 +205,14 @@ html,body{margin:0;height:100%;background:#0c1326}
 }
 
 /* ---- intro timeline ---- */
+/* Landing page: the nebula, veil and stars ease in slowly from the dark. */
+.si-play .si-veil,
+.si-play .si-sky {
+  animation: si-fade 3s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+}
 .si-play .si-nebula {
   animation:
-    si-fade 1.4s ease-out both,
+    si-fade 3.6s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both,
     si-drift 48s ease-in-out 1 alternate both;
 }
 
@@ -356,3 +361,7 @@ html,body{margin:0;height:100%;background:#0c1326}
 #app{height:100%}
 .si-intro{margin:0;aspect-ratio:auto;min-height:100svh;height:100svh;box-shadow:none;border-radius:0}
 .si-replay{bottom:1.25rem}
+
+@media (prefers-reduced-motion: reduce) {
+  .si-play .si-veil, .si-play .si-sky, .si-play .si-nebula { animation: none; }
+}
