@@ -154,7 +154,7 @@ html,body{margin:0;height:100%;background:#0c1326}
 
 .si-wordmark {
   display: block;
-  width: calc(var(--wm) * 772.6 / 626.3); /* wordmark-si: STEDASTRA stays --wm wide */
+  width: var(--wm); /* plain wordmark */
   height: auto;
 }
 
