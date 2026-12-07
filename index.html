@@ -11,6 +11,14 @@
 <body>
 <div id="app"></div>
 <noscript><p style="color:#f4eee4;font-family:Georgia,serif;text-align:center;padding-top:40vh">Stedastra — Find your way back.</p></noscript>
+<div class="gate" id="gate">
+<form id="gate-form" autocomplete="off">
+<input id="gate-input" type="text" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Access code" aria-label="Access code">
+<button type="submit">Enter</button>
+</form>
+<p class="gate-msg" id="gate-msg" role="status" aria-live="polite"></p>
+</div>
 <script src="intro.js"></script>
+<script src="gate.js"></script>
 </body>
 </html>
